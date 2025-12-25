@@ -17,3 +17,6 @@ Links to QAYA Posts :
 * [Chute de l'IA](https://www.linkedin.com/posts/dominicpelletier_on-parle-beaucoup-de-la-chute-de-lia-on-activity-7395139493684736000-Je1L)
 * [L'oubli est une force](https://www.linkedin.com/posts/dominicpelletier_ce-qui-rend-lhumain-cr%C3%A9atif-cest-sa-capacit%C3%A9-activity-7394351214097866752-fKJo)
 * [Qaya n’est ni femme, ni homme](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7393675351610138624-mEQp)
+* [L'IA comprend l'image](https://www.linkedin.com/posts/dominicpelletier_on-parle-beaucoup-de-vision-artificielle-activity-7393243291732828160-Y1e_)
+* [Bayes](https://www.linkedin.com/posts/dominicpelletier_tout-le-monde-cite-bayes-moi-le-premier-activity-7392371763541868544-zwxG)
+* 
