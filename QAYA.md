@@ -19,4 +19,5 @@ Links to QAYA Posts :
 * [Qaya n’est ni femme, ni homme](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7393675351610138624-mEQp)
 * [L'IA comprend l'image](https://www.linkedin.com/posts/dominicpelletier_on-parle-beaucoup-de-vision-artificielle-activity-7393243291732828160-Y1e_)
 * [Bayes](https://www.linkedin.com/posts/dominicpelletier_tout-le-monde-cite-bayes-moi-le-premier-activity-7392371763541868544-zwxG)
+* [Temporal Contrastive Learning : TCL](https://www.linkedin.com/posts/dominicpelletier_et-si-le-temps-suffisait-pour-apprendre-activity-7392214285806120962-VRz8)
 * 
