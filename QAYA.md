@@ -34,3 +34,10 @@ Links to QAYA Posts :
 * [immortalité numérique](https://www.linkedin.com/posts/dominicpelletier_la-v%C3%A9rit%C3%A9-sur-limmortalit%C3%A9-num%C3%A9rique-les-activity-7388959814548213761-RjxW)
 * [réseaux sociaux](https://www.linkedin.com/posts/dominicpelletier_la-v%C3%A9rit%C3%A9-sur-les-r%C3%A9seaux-sociaux-et-si-activity-7388454417500647424-TPnn)
 * [modèle de Neural Network Quantum States : NNQS](https://www.linkedin.com/posts/dominicpelletier_quand-les-r%C3%A9seaux-neuronaux-plongent-dans-activity-7388255197787181056-R-6l)
+* [mur du gigantisme](https://www.linkedin.com/posts/dominicpelletier_et-si-plus-gros-ne-voulait-plus-dire-plus-activity-7388196891303243776-Ub3x)
+* [IA voit la pluie](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7387436990541111296-zqJq)
+* [écho quantique](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7387020062584635393-1Jb5)
+* [gradient](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7385977859615457281-uHK3)
+* [Conditional Random Fields : CRF](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7385303506456510464-GDsL)
+* [Python 3.14](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7384977428378615808-qrad)
+
