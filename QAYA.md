@@ -23,4 +23,8 @@ Links to QAYA Posts :
 * [Recurrent Time Cells : RTC](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7392154074416107520-MEU6)
 * [Continuous-Time Recurrent Neural Networks : CTRNN](https://www.linkedin.com/posts/dominicpelletier_avant-les-r%C3%A9seaux-liquides-il-y-avait-les-activity-7391827464706236417-CX0O)
 * [Dynamic Bayesian Networks : DBN](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7391446975747051521-WTFw)
+* [L'humain augmenté](https://www.linkedin.com/posts/dominicpelletier_les-entreprises-veulent-toutes-la-m%C3%AAme-chose-activity-7391140085074771968-a6le)
+* [Liquid Neural Network : LNN](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7390721869596827649-RjJZ)
+* [Lesd IAs qui prédisent](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7390345048183435264-NlFl)
+* [LA PEUR DES MACHINES](https://www.linkedin.com/posts/dominicpelletier_et-si-tout-ce-quon-attribue-aux-machines-activity-7390062513385590784-ecx-)
 
