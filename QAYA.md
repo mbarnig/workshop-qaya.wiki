@@ -68,3 +68,4 @@ Links to QAYA Posts :
 * [écosystème de modèles d’apprentissage automatique](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7381221770508541953-OfFY)
 * [symbiose](https://www.linkedin.com/posts/dominicpelletier_comparer-lia-et-lhumain-cest-confondre-activity-7381047342726057984-w3LV)
 * [Ces ROBOTS n’aiment PAS qu’on leur dise NON](https://www.linkedin.com/posts/dominicpelletier_ces-robots-naiment-pas-quon-leur-dise-non-activity-7380914296718848000-oOcg)
+[CRESt](https://www.linkedin.com/posts/dominicpelletier_ia-mit-crest-activity-7380859497969389568-VHdv)
