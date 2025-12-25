@@ -21,4 +21,5 @@ Links to QAYA Posts :
 * [Bayes](https://www.linkedin.com/posts/dominicpelletier_tout-le-monde-cite-bayes-moi-le-premier-activity-7392371763541868544-zwxG)
 * [Temporal Contrastive Learning : TCL](https://www.linkedin.com/posts/dominicpelletier_et-si-le-temps-suffisait-pour-apprendre-activity-7392214285806120962-VRz8)
 * [Recurrent Time Cells : RTC](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7392154074416107520-MEU6)
-
+* [Continuous-Time Recurrent Neural Networks : CTRNN](https://www.linkedin.com/posts/dominicpelletier_avant-les-r%C3%A9seaux-liquides-il-y-avait-les-activity-7391827464706236417-CX0O)
+* 
