@@ -29,4 +29,8 @@ Links to QAYA Posts :
 * [LA PEUR DES MACHINES](https://www.linkedin.com/posts/dominicpelletier_et-si-tout-ce-quon-attribue-aux-machines-activity-7390062513385590784-ecx-)
 * [La recette IA](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7390026837013471232-ejo0)
 * [Le cadeau c'est toi](https://www.linkedin.com/posts/dominicpelletier_technoraezalise-activity-7389311693459185664-YOpC)
-* 
+* [abstraction cotrôlée](https://www.linkedin.com/posts/dominicpelletier_on-parle-souvent-de-profondeur-des-r%C3%A9seaux-activity-7389284950883082240-aJFT)
+* [différenciation spontanée](https://www.linkedin.com/posts/dominicpelletier_dans-un-r%C3%A9seau-fully-connected-tous-les-activity-7389239674289999872-yPrd)
+* [immortalité numérique](https://www.linkedin.com/posts/dominicpelletier_la-v%C3%A9rit%C3%A9-sur-limmortalit%C3%A9-num%C3%A9rique-les-activity-7388959814548213761-RjxW)
+* [réseaux sociaux](https://www.linkedin.com/posts/dominicpelletier_la-v%C3%A9rit%C3%A9-sur-les-r%C3%A9seaux-sociaux-et-si-activity-7388454417500647424-TPnn)
+* [modèle de Neural Network Quantum States : NNQS](https://www.linkedin.com/posts/dominicpelletier_quand-les-r%C3%A9seaux-neuronaux-plongent-dans-activity-7388255197787181056-R-6l)
