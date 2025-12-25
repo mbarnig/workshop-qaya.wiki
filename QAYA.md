@@ -54,4 +54,14 @@ Links to QAYA Posts :
 * [apprentissage supervisé](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7382777033027911682--MTH)
 * [L'IA voit jaune](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7382752444302139393-qr2i)
 * [L'école des IAs](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7382714984046284800-1eu6)
-* [Mémoire quin oublie](https://www.linkedin.com/posts/dominicpelletier_lnn-technoraezalisme-activity-7382384454167740416-xjlc)
+* [Mémoire qui oublie](https://www.linkedin.com/posts/dominicpelletier_lnn-technoraezalisme-activity-7382384454167740416-xjlc)
+* [LNNs et LMMs](https://www.linkedin.com/posts/dominicpelletier_iintelligenceartificielle-lnn-activity-7382336980929576961-e7sG)
+* [purisme intellectuel](https://www.linkedin.com/posts/dominicpelletier_machinelearning-bayesianstatistics-ai-activity-7382107928020848641-yDtG)
+* [raisonneent récursif](https://www.linkedin.com/posts/dominicpelletier_le-raisonnement-r%C3%A9cursif-refait-surface-dans-activity-7382100929115897856-FXAF)
+* [Capsule – Préparatoire #2](https://www.linkedin.com/posts/dominicpelletier_les-r%C3%A9seaux-de-neurones-les-capsules-pr%C3%A9paratoires-activity-7382085130988855296-L9H3)
+* [capsules simples](https://www.linkedin.com/posts/dominicpelletier_il-fut-un-temps-o%C3%B9-javais-r%C3%A9alis%C3%A9-quelques-activity-7381716361808355328-p_Hk)
+* [Théorème de Bayes](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7381644569224040448-CKxe)
+* [loi de Poisson](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7381584264473059329-zojy)
+* [RF-DETR Segmentation](https://www.linkedin.com/posts/dominicpelletier_segmentation-transformers-opensource-activity-7381395931184795648-CDFD)
+
+
