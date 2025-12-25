@@ -63,5 +63,8 @@ Links to QAYA Posts :
 * [Théorème de Bayes](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7381644569224040448-CKxe)
 * [loi de Poisson](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7381584264473059329-zojy)
 * [RF-DETR Segmentation](https://www.linkedin.com/posts/dominicpelletier_segmentation-transformers-opensource-activity-7381395931184795648-CDFD)
-
-
+* [puces spécialisées](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7381307826260041729-nMRh)
+* [figure de l’anthropomorphisme](https://www.linkedin.com/posts/dominicpelletier_il-respire-comme-un-%C3%AAtre-vivant-la-activity-7381264027991044096-ysPc)
+* [écosystème de modèles d’apprentissage automatique](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7381221770508541953-OfFY)
+* [symbiose](https://www.linkedin.com/posts/dominicpelletier_comparer-lia-et-lhumain-cest-confondre-activity-7381047342726057984-w3LV)
+* [Ces ROBOTS n’aiment PAS qu’on leur dise NON](https://www.linkedin.com/posts/dominicpelletier_ces-robots-naiment-pas-quon-leur-dise-non-activity-7380914296718848000-oOcg)
