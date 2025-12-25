@@ -6,3 +6,7 @@ Links to QAYA Posts :
 * [Les fauxb experts IA](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7402439651443236864-XVSn)
 * [Qunatification](https://www.linkedin.com/posts/dominicpelletier_quand-on-parle-de-quantification-on-associe-activity-7401602355080888320-WWKw)
 * [Fin du Bitcoin](https://www.linkedin.com/posts/dominicpelletier_normalement-je-ne-commente-ni-politique-activity-7401226876087746560-nO9s)
+* [QAYA Floats](https://www.linkedin.com/posts/dominicpelletier_ce-que-qaya%C2%B3-ma-forc%C3%A9-%C3%A0-comprendre-la-activity-7400557720564817920-i_dq)
+* [Nombres flottahts](https://www.linkedin.com/posts/dominicpelletier_aujourdhui-je-pose-quelque-chose-dimportant-activity-7399453016501948417-_Itu)
+* [Formats numériques](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7399052391074983937-3b6i)
+* 
