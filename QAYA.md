@@ -9,4 +9,6 @@ Links to QAYA Posts :
 * [QAYA Floats](https://www.linkedin.com/posts/dominicpelletier_ce-que-qaya%C2%B3-ma-forc%C3%A9-%C3%A0-comprendre-la-activity-7400557720564817920-i_dq)
 * [Nombres flottahts](https://www.linkedin.com/posts/dominicpelletier_aujourdhui-je-pose-quelque-chose-dimportant-activity-7399453016501948417-_Itu)
 * [Formats numériques](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7399052391074983937-3b6i)
-* 
+* [IEEE-754](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7398674558574141440-e5iS)
+[Types de programmation](https://www.linkedin.com/posts/dominicpelletier_la-programmation-et-plus-encore-lintelligence-activity-7398317947607478272-sYau)
+
