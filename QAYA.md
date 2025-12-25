@@ -28,4 +28,5 @@ Links to QAYA Posts :
 * [Lesd IAs qui prédisent](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7390345048183435264-NlFl)
 * [LA PEUR DES MACHINES](https://www.linkedin.com/posts/dominicpelletier_et-si-tout-ce-quon-attribue-aux-machines-activity-7390062513385590784-ecx-)
 * [La recette IA](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7390026837013471232-ejo0)
+* [Le cadeau c'est toi](https://www.linkedin.com/posts/dominicpelletier_technoraezalise-activity-7389311693459185664-YOpC)
 * 
