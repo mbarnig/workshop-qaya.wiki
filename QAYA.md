@@ -40,4 +40,7 @@ Links to QAYA Posts :
 * [gradient](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7385977859615457281-uHK3)
 * [Conditional Random Fields : CRF](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7385303506456510464-GDsL)
 * [Python 3.14](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7384977428378615808-qrad)
-
+* [Physique & Mathématique](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7384903397113778176-38yr)
+* [Agentic Content Engineering](https://www.linkedin.com/posts/dominicpelletier_agentic-context-engineering-activity-7384845659679653888-_dgM)
+* [Inverse Reinforcement Learning : IRL](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7384692709200011265-lLCJ)
+* [L’anthropomorphisme des mathématiques](https://www.linkedin.com/posts/dominicpelletier_technoraezalisme-activity-7384284979712937984-z1At)
